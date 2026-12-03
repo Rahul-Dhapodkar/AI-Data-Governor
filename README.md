@@ -101,3 +101,4 @@ This project is a proof of concept. Please read these before using it.
 ## Author
 
 Rahul Dhapodkar
+Email - rahuldhapodkar08@gmail.com
